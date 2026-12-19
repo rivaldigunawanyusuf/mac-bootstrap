@@ -11,11 +11,11 @@ Note: This repo is intentionally kept **separate** from `craftkit` so `craftkit`
 
 1. **Homebrew** (installs Homebrew if missing, then runs `Brewfile`):
    - **18 CLI & scanner tools:** `bat`, `bun`, `cargo-audit`, `eza`, `fzf`, `gh`, `git`, `gitleaks`, `hadolint`, `jq`, `kubeconform`, `mise`, `ripgrep`, `rtk`, `trivy`, `uv`, `zoxide`, `zsh`
-   - **19 desktop apps & font (all non-built-in apps):**
+   - **20 desktop apps & font (all non-built-in apps):**
      - Browser & Terminal: `Google Chrome`, `iTerm2`, `JetBrains Mono Nerd Font`
      - AI & IDEs: `Antigravity`, `Antigravity IDE`, `Visual Studio Code`
      - Design: `FigCraft` (includes `figcraft-cli` bundled inside the app)
-     - Dev & Containers: `OrbStack`, `Postman`, `TablePlus`
+     - Dev, Containers & Remote: `OrbStack`, `Postman`, `TablePlus`, `Windows App`
      - Notes & Chat: `Obsidian`, `Discord`
      - Menu Bar & Utilities: `Stats`, `Ice` (`jordanbaird-ice`), `Atoll`, `FineTune`, `Raycast`, `Keka`, `AppCleaner`
 2. **Shell & Terminal (exact look and feel):**

@@ -11,7 +11,7 @@ Read ~/Documents/Projects/Personal/mac-bootstrap/BOOTSTRAP.md completely and set
 1. Check Xcode Command Line Tools and Homebrew; install Homebrew if missing.
 2. Run `bash ~/Documents/Projects/Personal/mac-bootstrap/setup.sh --dry-run` first to review every step.
 3. Run `bash ~/Documents/Projects/Personal/mac-bootstrap/setup.sh` to install and restore:
-   - All Homebrew CLI tools, security scanners, JetBrains Mono Nerd Font, and all desktop apps from Brewfile (including Google Chrome, iTerm2, Antigravity, Antigravity IDE, VS Code, FigCraft, OrbStack, Postman, TablePlus, Obsidian, Discord, Stats, Ice, Atoll, FineTune, Raycast, Keka, AppCleaner).
+   - All Homebrew CLI tools, security scanners, JetBrains Mono Nerd Font, and all desktop apps from Brewfile (including Google Chrome, iTerm2, Antigravity, Antigravity IDE, VS Code, FigCraft, OrbStack, Postman, TablePlus, Windows App, Obsidian, Discord, Stats, Ice, Atoll, FineTune, Raycast, Keka, AppCleaner).
    - Oh My Zsh, Powerlevel10k, zsh-autosuggestions, zsh-syntax-highlighting, `.zshrc`, `.zprofile`, `.p10k.zsh`, `.gitconfig`, `mise`, `bat` Catppuccin Mocha theme cache, and iTerm2 shell integration.
    - iTerm2 and menu bar utility preferences (Stats, Ice, Atoll, FineTune) with `__HOME__` expanded to the current user's `$HOME`.
    - macOS Dark mode and exact bottom Dock layout (tilesize 50, show-recents true, 12 pinned apps in order) via `scripts/restore-dock.sh`.

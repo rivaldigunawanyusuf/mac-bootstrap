@@ -39,10 +39,11 @@ cask "visual-studio-code"
 # Design (local-first; bundles figcraft-cli inside FigCraft.app)
 cask "figcraft"
 
-# Developer tools & containers
+# Developer tools, containers & remote access
 cask "orbstack"
 cask "postman"
 cask "tableplus"
+cask "windows-app"
 
 # Knowledge & communication
 cask "discord"
