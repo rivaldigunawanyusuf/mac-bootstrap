@@ -50,9 +50,10 @@ Note: This repo is intentionally kept **separate** from `craftkit` so `craftkit`
    - `rustup` (installed when needed or during full setup)
    - `~/.local/bin/figcraft-cli` symlinked to `/Applications/FigCraft.app/Contents/MacOS/figcraft-cli`
    - `~/.local/bin/figcraft-mcp` toggle script (`on | off | status | init`)
+   - `~/Documents/Projects/{Office,Personal,Freelance,Lab}` subfolders seeded with generic rule templates from `templates/projects/` (only when missing — no repo inventory hardcoded)
    - `~/Documents/Resources/ArtCraft/Agents/FigCraft` workspace folder (keeps `~/Documents` strictly PARA: only `Projects`, `Areas`, `Resources`, `Archives`)
 6. **AI Agents, Skills & Token-Saving Setup:**
-   - Clones `https://github.com/rivaldigunawanyusuf/craftkit.git` into `~/Documents/Projects/craftkit` (untouched!)
+   - Clones `https://github.com/rivaldigunawanyusuf/craftkit.git` into `~/Documents/Projects/Personal/craftkit` (untouched!)
    - Links `craftkit` plugin (`~/.gemini/config/plugins/craftkit`) and Claude skill (`~/.claude/skills/craftkit`)
    - Installs `local-env` rules (`AGENTS.md` with on-demand Design & UI Skill Routing)
    - Installs bundled `figcraft-design` skill (CLI-first, **0 MCP startup tokens**)

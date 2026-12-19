@@ -1,5 +1,5 @@
 @$HOME/.codex/RTK.md
-@$HOME/Documents/Projects/craftkit/rules/AGENTS.md
+@$HOME/Documents/Projects/Personal/craftkit/rules/AGENTS.md
 @$HOME/.gemini/config/plugins/local-env/rules/AGENTS.md
 
 # graphify

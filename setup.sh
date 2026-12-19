@@ -81,7 +81,26 @@ fi
 
 # 3. Dotfiles & shell configs
 echo "==> Restoring dotfiles (.zshrc, .zprofile, .p10k.zsh, .gitconfig, mise, bat, iTerm2 integration)"
-run mkdir -p "$HOME/.config/mise" "$HOME/.config/bat/themes" "$HOME/.local/bin" "$HOME/Documents/Projects" "$HOME/Documents/Areas" "$HOME/Documents/Resources/ArtCraft/Agents/FigCraft" "$HOME/Documents/Archives"
+run mkdir -p "$HOME/.config/mise" "$HOME/.config/bat/themes" "$HOME/.local/bin" \
+  "$HOME/Documents/Projects/Office" \
+  "$HOME/Documents/Projects/Personal" \
+  "$HOME/Documents/Projects/Freelance" \
+  "$HOME/Documents/Projects/Lab" \
+  "$HOME/Documents/Areas" \
+  "$HOME/Documents/Resources/ArtCraft/Agents/FigCraft" \
+  "$HOME/Documents/Archives"
+
+# Seed generic PARA project rules only when missing (never overwrite customized files)
+if [[ -d "$REPO_ROOT/templates/projects" ]]; then
+  while IFS= read -r tmpl; do
+    rel="${tmpl#"$REPO_ROOT/templates/projects/"}"
+    dst="$HOME/Documents/Projects/$rel"
+    if [[ ! -f "$dst" ]]; then
+      run mkdir -p "$(dirname "$dst")"
+      run cp "$tmpl" "$dst"
+    fi
+  done < <(find "$REPO_ROOT/templates/projects" -type f | sort)
+fi
 run cp "$REPO_ROOT/dotfiles/.zshrc" "$HOME/.zshrc"
 run cp "$REPO_ROOT/dotfiles/.zprofile" "$HOME/.zprofile"
 run cp "$REPO_ROOT/dotfiles/.p10k.zsh" "$HOME/.p10k.zsh"
@@ -169,13 +188,13 @@ run chmod +x "$HOME/.local/bin/figcraft-mcp"
 
 # 8. CraftKit (cloned separately; untouched), local-env rules, agent instructions, and skills
 echo "==> Setting up CraftKit, agent instructions, and skills"
-run mkdir -p "$HOME/Documents/Projects" "$HOME/.agents/skills" "$HOME/.claude/skills" "$HOME/.codex/skills" "$HOME/.gemini/config/skills" "$HOME/.gemini/config/plugins/local-env/rules" "$HOME/.copilot"
+run mkdir -p "$HOME/Documents/Projects/Personal" "$HOME/.agents/skills" "$HOME/.claude/skills" "$HOME/.codex/skills" "$HOME/.gemini/config/skills" "$HOME/.gemini/config/plugins/local-env/rules" "$HOME/.copilot"
 
-if [[ ! -d "$HOME/Documents/Projects/craftkit" ]]; then
-  run git clone https://github.com/rivaldigunawanyusuf/craftkit.git "$HOME/Documents/Projects/craftkit"
+if [[ ! -d "$HOME/Documents/Projects/Personal/craftkit" ]]; then
+  run git clone https://github.com/rivaldigunawanyusuf/craftkit.git "$HOME/Documents/Projects/Personal/craftkit"
 fi
-run ln -sfn "$HOME/Documents/Projects/craftkit" "$HOME/.gemini/config/plugins/craftkit"
-run ln -sfn "$HOME/Documents/Projects/craftkit/skills/craftkit" "$HOME/.claude/skills/craftkit"
+run ln -sfn "$HOME/Documents/Projects/Personal/craftkit" "$HOME/.gemini/config/plugins/craftkit"
+run ln -sfn "$HOME/Documents/Projects/Personal/craftkit/skills/craftkit" "$HOME/.claude/skills/craftkit"
 
 run cp "$REPO_ROOT/agents/local-env-AGENTS.md" "$HOME/.gemini/config/plugins/local-env/rules/AGENTS.md"
 if [[ "$DRY_RUN" -eq 1 ]]; then
