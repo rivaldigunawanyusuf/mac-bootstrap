@@ -1,0 +1,9 @@
+.DS_Store
+*.bak
+*.log
+*.tmp
+__pycache__/
+.env
+*.token
+*.key
+*.pem

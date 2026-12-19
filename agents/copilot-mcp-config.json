@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "github/github-mcp-server": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "tools": [
+        "*"
+      ]
+    },
+    "antfu/nuxt-mcp": {
+      "type": "sse",
+      "url": "https://mcp.nuxt.com/sse",
+      "tools": [
+        "*"
+      ]
+    },
+    "microsoftdocs/mcp": {
+      "type": "http",
+      "url": "https://learn.microsoft.com/api/mcp",
+      "tools": [
+        "*"
+      ]
+    }
+  }
+}

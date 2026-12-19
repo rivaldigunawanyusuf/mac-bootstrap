@@ -1,0 +1,43 @@
+{
+  "version": "1.0.0",
+  "craftkit_repo": "https://github.com/rivaldigunawanyusuf/craftkit.git",
+  "bundled_skills": [
+    { "name": "craftkit", "source": "craftkit/skills/craftkit" },
+    { "name": "figcraft-design", "source": "agents/figcraft-design" }
+  ],
+  "external_skills": [
+    { "repo": "anthropics/skills", "skill": "frontend-design", "group": "design" },
+    { "repo": "nextlevelbuilder/ui-ux-pro-max-skill", "skill": "ui-ux-pro-max", "group": "design" },
+    { "repo": "anthropics/skills", "skill": "docx", "group": "documents" },
+    { "repo": "anthropics/skills", "skill": "pdf", "group": "documents" },
+    { "repo": "anthropics/skills", "skill": "pptx", "group": "documents" },
+    { "repo": "anthropics/skills", "skill": "xlsx", "group": "documents" },
+    { "repo": "vercel-labs/skills", "skill": "find-skills", "group": "tooling" },
+    { "repo": "anthropics/skills", "skill": "skill-creator", "group": "tooling" },
+    { "repo": "vercel-labs/agent-browser", "skill": "agent-browser", "group": "tooling", "agent": "claude" },
+    { "repo": "mattpocock/skills", "skill": "git-guardrails-claude-code", "group": "tooling", "agent": "claude" },
+    { "repo": "laravel/boost", "skill": "laravel-best-practices", "group": "stack" },
+    { "repo": "asyrafhussin/agent-skills", "skill": "php-best-practices", "group": "stack" },
+    { "repo": "mcollina/skills", "skill": "node", "group": "stack" },
+    { "repo": "prisma/skills", "skill": "prisma-cli", "group": "stack" },
+    { "repo": "prisma/skills", "skill": "prisma-client-api", "group": "stack" },
+    { "repo": "prisma/skills", "skill": "prisma-orm-setup", "group": "stack" },
+    { "repo": "trailofbits/skills", "skill": "audit-context-building", "group": "security" },
+    { "repo": "trailofbits/skills", "skill": "constant-time-analysis", "group": "security" },
+    { "repo": "trailofbits/skills", "skill": "differential-review", "group": "security" },
+    { "repo": "trailofbits/skills", "skill": "rust-review", "group": "security" },
+    { "repo": "trailofbits/skills", "skill": "sharp-edges", "group": "security" },
+    { "repo": "trailofbits/skills", "skill": "supply-chain-risk-auditor", "group": "security" },
+    { "repo": "trailofbits/skills", "skill": "variant-analysis", "group": "security" },
+    { "repo": "trailofbits/skills", "skill": "zeroize-audit", "group": "security" }
+  ],
+  "runtimes": {
+    "mise": ["node@lts", "python@3"],
+    "uv_tools": ["graphifyy"],
+    "rustup": true
+  },
+  "token_saving": {
+    "figcraft_mcp_global": false,
+    "rtk_enabled": true
+  }
+}

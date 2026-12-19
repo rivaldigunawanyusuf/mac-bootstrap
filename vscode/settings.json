@@ -1,0 +1,85 @@
+{
+  "tabnine.experimentalAutoImports": true,
+  "intelephense.diagnostics.undefinedClassConstants": false,
+  "intelephense.diagnostics.undefinedConstants": false,
+  "intelephense.diagnostics.undefinedFunctions": false,
+  "intelephense.diagnostics.undefinedMethods": false,
+  "intelephense.diagnostics.undefinedProperties": false,
+  "vscode-pets.throwBallWithMouse": true,
+  "terminal.integrated.gpuAcceleration": "off",
+  "vscode_vibrancy.opacity": -50,
+  "vscode_vibrancy.theme": "Tokyo Night Storm",
+  "vscode-pets.theme": "beach",
+  "workbench.colorTheme": "Dracula Theme",
+  "intelephense.diagnostics.typeErrors": false,
+  "intelephense.diagnostics.undefinedTypes": false,
+  "explorer.confirmDelete": false,
+  "diffEditor.maxComputationTime": 0,
+  "diffEditor.ignoreTrimWhitespace": false,
+  "diffEditor.renderSideBySide": true,
+  "[php]": {
+    "editor.defaultFormatter": "kokororin.vscode-phpfmt"
+  },
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.stickyScroll.enabled": false,
+  "terminal.integrated.defaultProfile.windows": "Command Prompt",
+  "code-runner.runInTerminal": true,
+  "discord.detailsIdling": "Exploring",
+  "discord.largeImageIdling": "Exploring",
+  "discord.lowerDetailsIdling": "Exploring",
+  "html.autoClosingTags": false,
+  "diffEditor.experimental.showMoves": true,
+  "cSpell.userWords": [
+    "axios",
+    "NUXT"
+  ],
+  "workbench.iconTheme": "vscode-icons",
+  "editor.tabSize": 2,
+  "editor.largeFileOptimizations": false,
+  "typescript.validate.enable": false,
+  "workbench.editor.wrapTabs": true,
+  "[dart]": {
+    "editor.formatOnSave": true,
+    "editor.formatOnType": true,
+    "editor.rulers": [
+      80
+    ],
+    "editor.selectionHighlight": false,
+    "editor.tabCompletion": "onlySnippets",
+    "editor.wordBasedSuggestions": "off"
+  },
+  "discord.detailsEditing": "Editing SECRET {file_size}",
+  "discord.detailsDebugging": "Debugging SECRET {file_size}",
+  "discord.lowerDetailsDebugging": "Debugging: SECRET",
+  "discord.lowerDetailsEditing": "Workspace: SECRET",
+  "discord.smallImage": "SECRET",
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": true,
+    "markdown": true,
+    "scminput": false
+  },
+  "workbench.editor.empty.hint": "hidden",
+  "docker.extension.enableComposeLanguageServer": false,
+  "database-client.autoSync": true,
+  "chat.mcp.serverSampling": {
+    "Global in Code: memory": {
+      "allowedModels": [
+        "copilot/gpt-4.1",
+        "copilot/claude-sonnet-4",
+        "copilot/gpt-5",
+        "copilot/gpt-5-mini"
+      ]
+    }
+  },
+  "chat.mcp.gallery.enabled": true,
+  "claudeCode.preferredLocation": "panel",
+  "claudeCode.selectedModel": "default",
+  "claudeCode.useCtrlEnterToSend": true,
+  "terminal.integrated.initialHint": false,
+  "chat.viewSessions.orientation": "stacked",
+  "claudeCode.newLook": true
+}

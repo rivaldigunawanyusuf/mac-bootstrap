@@ -1,0 +1,9 @@
+[credential "https://github.com"]
+	helper = 
+	helper = !/opt/homebrew/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/opt/homebrew/bin/gh auth git-credential
+[user]
+	name = rivaldigunawanyusuf
+	email = 88784808+rivaldigunawanyusuf@users.noreply.github.com

@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>KeyboardShortcuts_clipboardHistoryPanel</key>
+	<string></string>
+	<key>KeyboardShortcuts_colorPickerPanel</key>
+	<string></string>
+	<key>KeyboardShortcuts_screenAssistantPanel</key>
+	<string></string>
+	<key>KeyboardShortcuts_startDemoTimer</key>
+	<string></string>
+	<key>KeyboardShortcuts_toggleCaffeinate</key>
+	<string></string>
+	<key>KeyboardShortcuts_toggleNotchOpen</key>
+	<string></string>
+	<key>KeyboardShortcuts_toggleSneakPeek</key>
+	<string></string>
+	<key>KeyboardShortcuts_toggleTerminalTab</key>
+	<string></string>
+	<key>NSNavPanelExpandedSizeForOpenMode</key>
+	<string>{880, 448}</string>
+	<key>NSOSPLastRootDirectory</key>
+	<data>
+	Ym9va6gCAAAAAAUQQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+	AAAAAAAAAAAAAAAAAIgBAAAEAAAAAwMAAAAAACAFAAAAAQEAAFVzZXJzAAAAEwAAAAEB
+	AAByaXZhbGRpZ3VuYXdhbnl1c3VmAAkAAAABAQAARG9jdW1lbnRzAAAADAAAAAEGAAAQ
+	AAAAIAAAADwAAAAIAAAABAMAAAVSAAAAAAAACAAAAAQDAABXzAAAAAAAAAgAAAAEAwAA
+	iMwAAAAAAAAMAAAAAQYAAGQAAAB0AAAAhAAAAAgAAAAABAAAQchgwXeAAAAYAAAAAQIA
+	AAIAAAAAAAAADwAAAAAAAAAAAAAAAAAAAAAAAAABBQAACAAAAAQDAAABAAAAAAAAAAQA
+	AAADAwAA9QEAAAgAAAABCQAAZmlsZTovLy8MAAAAAQEAAE1hY2ludG9zaCBIRAgAAAAE
+	AwAAAACHETkAAAAkAAAAAQEAAERDMzlBM0QxLTcwMDctNEZGOC05Nzc2LUY4QjBDRkZF
+	RTcyNRgAAAABAgAAgQAAAAEAAADvEwAAAQAAAAAAAAAAAAAAAQAAAAEBAAAvAAAA2AAA
+	AP7///8BAAAAAAAAABEAAAAEEAAAUAAAAAAAAAAFEAAAlAAAAAAAAAAQEAAAuAAAAAAA
+	AABAEAAAqAAAAAAAAAACIAAAfAEAAAAAAAAFIAAA/AAAAAAAAAAQIAAADAEAAAAAAAAR
+	IAAAMAEAAAAAAAASIAAAIAEAAAAAAAATIAAAqAAAAAAAAAAgIAAAXAEAAAAAAAAwIAAA
+	2AAAAAAAAAABwAAA4AAAAAAAAAARwAAAIAAAAAAAAAASwAAA8AAAAAAAAAAB0AAA2AAA
+	AAAAAAAQ0AAABAAAAAAAAAA=
+	</data>
+	<key>NSStatusItem VisibleCC Item-0</key>
+	<false/>
+	<key>SUAutomaticallyUpdate</key>
+	<false/>
+	<key>SUEnableAutomaticChecks</key>
+	<true/>
+	<key>SUHasLaunchedBefore</key>
+	<true/>
+	<key>SULastCheckTime</key>
+	<date>2026-12-19T12:40:48Z</date>
+	<key>SUSendProfileInfo</key>
+	<false/>
+	<key>capsLockIndicatorTintMode</key>
+	<string>white</string>
+	<key>customIdleAnimations</key>
+	<array>
+		<string>{"id":"873B057B-7DB0-41FC-9D97-5A5CB1D9D881","isBuiltIn":true,"name":"Dog waiting","source":{"lottieFile":{"_0":"file:\/\/\/Applications\/Atoll.app\/Contents\/Resources\/Dog%20waiting.json"}},"speed":1}</string>
+		<string>{"id":"658315A9-3B76-4342-9929-D18A2B7535B6","isBuiltIn":true,"name":"Moody Dog","source":{"lottieFile":{"_0":"file:\/\/\/Applications\/Atoll.app\/Contents\/Resources\/Moody%20Dog.json"}},"speed":1}</string>
+		<string>{"id":"CF7774FD-0C51-4C92-BCDD-169DA3FD13D8","isBuiltIn":true,"name":"Orange Cat Peeping","source":{"lottieFile":{"_0":"file:\/\/\/Applications\/Atoll.app\/Contents\/Resources\/Orange%20Cat%20Peeping.json"}},"speed":1}</string>
+		<string>{"id":"847FD8CF-794D-4B7B-81CB-F2785CD31EEA","isBuiltIn":true,"name":"Reindeer","source":{"lottieFile":{"_0":"file:\/\/\/Applications\/Atoll.app\/Contents\/Resources\/Reindeer.json"}},"speed":1}</string>
+	</array>
+	<key>didAutoPromptAccessibilityForBuild</key>
+	<string>20261128003</string>
+	<key>didMigrateCapsLockTintMode</key>
+	<true/>
+	<key>didMigrateClipboardShortcutToV</key>
+	<true/>
+	<key>didMigrateMusicAuxControls</key>
+	<true/>
+	<key>didMigrateMusicControlSlots</key>
+	<true/>
+	<key>didMigrateThirdPartyDDCIntegration</key>
+	<true/>
+	<key>enableBetterDisplayIntegration</key>
+	<false/>
+	<key>enableClipboardManager</key>
+	<false/>
+	<key>enableColorPickerFeature</key>
+	<false/>
+	<key>enableHaptics</key>
+	<true/>
+	<key>enableLunarIntegration</key>
+	<false/>
+	<key>enableLyrics</key>
+	<false/>
+	<key>enableMinimalisticUI</key>
+	<true/>
+	<key>enablePerAppVolume</key>
+	<false/>
+	<key>enableScreenAssistant</key>
+	<false/>
+	<key>enableStatsFeature</key>
+	<false/>
+	<key>enableTerminalFeature</key>
+	<false/>
+	<key>enableTimerFeature</key>
+	<false/>
+	<key>externalDisplayStyle</key>
+	<string>Standard Notch</string>
+	<key>firstLaunch</key>
+	<false/>
+	<key>focusMonitoringMode</key>
+	<string>useDevTools</string>
+	<key>lockScreenGlassCustomizationMode</key>
+	<string>Custom Liquid</string>
+	<key>lockScreenGlassStyle</key>
+	<string>Liquid Glass</string>
+	<key>lockScreenMusicLiquidGlassVariant</key>
+	<integer>11</integer>
+	<key>lockScreenShowCalendarCountdown</key>
+	<false/>
+	<key>lockScreenShowCalendarEvent</key>
+	<false/>
+	<key>lockScreenWeatherWidgetStyle</key>
+	<string>Inline</string>
+	<key>mediaController</key>
+	<string>Now Playing</string>
+	<key>menubarIcon</key>
+	<false/>
+	<key>musicAuxRightControl</key>
+	<string>mediaOutput</string>
+	<key>musicControlSlots</key>
+	<array>
+		<string>"shuffle"</string>
+		<string>"trackBackward"</string>
+		<string>"playPause"</string>
+		<string>"trackForward"</string>
+		<string>"mediaOutput"</string>
+	</array>
+	<key>openNotchWidth</key>
+	<real>640.0</real>
+	<key>selectedIdleAnimation</key>
+	<string>{"id":"873B057B-7DB0-41FC-9D97-5A5CB1D9D881","isBuiltIn":true,"name":"Dog waiting","source":{"lottieFile":{"_0":"file:\/\/\/Applications\/Atoll.app\/Contents\/Resources\/Dog%20waiting.json"}},"speed":1}</string>
+	<key>showBatteryIndicator</key>
+	<false/>
+	<key>showCalendarBesideMusicPlayer</key>
+	<false/>
+	<key>showCalendarDatePicker</key>
+	<false/>
+	<key>showChargingBatteryHUD</key>
+	<true/>
+	<key>showMediaOutputControl</key>
+	<true/>
+	<key>showMirror</key>
+	<false/>
+	<key>showPerAppVolumeIcon</key>
+	<false/>
+	<key>showPowerStatusIcons</key>
+	<false/>
+	<key>useModernCloseAnimation</key>
+	<true/>
+</dict>
+</plist>

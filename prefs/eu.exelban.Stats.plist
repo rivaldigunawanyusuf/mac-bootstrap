@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Battery_barChart_position</key>
+	<integer>4</integer>
+	<key>Battery_batteryDetails_position</key>
+	<integer>1</integer>
+	<key>Battery_battery_position</key>
+	<integer>0</integer>
+	<key>Battery_icon_position</key>
+	<integer>5</integer>
+	<key>Battery_label_position</key>
+	<integer>3</integer>
+	<key>Battery_mini_position</key>
+	<integer>2</integer>
+	<key>Battery_state</key>
+	<false/>
+	<key>Battery_text_position</key>
+	<integer>6</integer>
+	<key>Battery_widget</key>
+	<string></string>
+	<key>Bluetooth_state</key>
+	<false/>
+	<key>CPU_state</key>
+	<true/>
+	<key>CPU_widget</key>
+	<string>line_chart</string>
+	<key>Clock_state</key>
+	<false/>
+	<key>Disk_state</key>
+	<false/>
+	<key>Disk_widget</key>
+	<string>bar_chart</string>
+	<key>GPU_state</key>
+	<true/>
+	<key>GPU_widget</key>
+	<string>mini</string>
+	<key>LaunchAtLoginNext</key>
+	<true/>
+	<key>NSStatusItem Preferred Position CPU_line_chart</key>
+	<integer>510</integer>
+	<key>NSStatusItem Preferred Position GPU_mini</key>
+	<integer>460</integer>
+	<key>NSStatusItem Preferred Position Network_speed</key>
+	<integer>360</integer>
+	<key>NSStatusItem Preferred Position RAM_bar_chart</key>
+	<integer>430</integer>
+	<key>NSToolbar Configuration eu.exelban.Stats.Settings.Toolbar</key>
+	<dict>
+		<key>TB Display Mode</key>
+		<integer>1</integer>
+		<key>TB Icon Size Mode</key>
+		<integer>1</integer>
+		<key>TB Is Shown</key>
+		<true/>
+		<key>TB Size Mode</key>
+		<integer>1</integer>
+	</dict>
+	<key>NSWindow Frame eu.exelban.Stats.Settings.WindowFrame</key>
+	<string>375 272 728 480 0 0 1470 923 </string>
+	<key>Network_state</key>
+	<true/>
+	<key>Network_widget</key>
+	<string>speed</string>
+	<key>RAM_state</key>
+	<true/>
+	<key>RAM_widget</key>
+	<string>bar_chart</string>
+	<key>Sensors_barChart_position</key>
+	<integer>2</integer>
+	<key>Sensors_icon_position</key>
+	<integer>4</integer>
+	<key>Sensors_label_position</key>
+	<integer>0</integer>
+	<key>Sensors_mini_position</key>
+	<integer>1</integer>
+	<key>Sensors_stack_position</key>
+	<integer>3</integer>
+	<key>Sensors_state</key>
+	<false/>
+	<key>Sensors_widget</key>
+	<string>label</string>
+	<key>runAtLoginInitialized</key>
+	<true/>
+	<key>setupProcess</key>
+	<true/>
+	<key>support_ts</key>
+	<integer>1797680668</integer>
+	<key>update-interval</key>
+	<string>Silent</string>
+	<key>updater_check_ts</key>
+	<integer>1797685282</integer>
+	<key>version</key>
+	<string>3.1.4</string>
+</dict>
+</plist>
