@@ -180,6 +180,11 @@ fi
 if command -v uv >/dev/null 2>&1 || [[ "$DRY_RUN" -eq 1 ]]; then
   run uv tool install graphifyy
 fi
+GRAPHIFY="$(command -v graphify || echo "$HOME/.local/bin/graphify")"
+if [[ -x "$GRAPHIFY" || "$DRY_RUN" -eq 1 ]]; then
+  run "$GRAPHIFY" install --platform claude
+  run "$GRAPHIFY" install --platform antigravity
+fi
 if [[ -x "/Applications/FigCraft.app/Contents/MacOS/figcraft-cli" || "$DRY_RUN" -eq 1 ]]; then
   run ln -sfn "/Applications/FigCraft.app/Contents/MacOS/figcraft-cli" "$HOME/.local/bin/figcraft-cli"
 fi
@@ -195,6 +200,18 @@ if [[ ! -d "$HOME/Documents/Projects/Personal/craftkit" ]]; then
 fi
 run ln -sfn "$HOME/Documents/Projects/Personal/craftkit" "$HOME/.gemini/config/plugins/craftkit"
 run ln -sfn "$HOME/Documents/Projects/Personal/craftkit/skills/craftkit" "$HOME/.claude/skills/craftkit"
+
+# Demo Video Kit (cloned separately). get-helpers.sh caches the clipping skills, which load only from the kit.
+if [[ ! -d "$HOME/Documents/Projects/Personal/demo-video-kit" ]]; then
+  run git clone https://github.com/rivaldigunawanyusuf/demo-video-kit.git "$HOME/Documents/Projects/Personal/demo-video-kit"
+fi
+run ln -sfn "$HOME/Documents/Projects/Personal/demo-video-kit/skills/demo-video-kit" "$HOME/.agents/skills/demo-video-kit"
+run ln -sfn "../../.agents/skills/demo-video-kit" "$HOME/.claude/skills/demo-video-kit"
+run ln -sfn "../../.agents/skills/demo-video-kit" "$HOME/.codex/skills/demo-video-kit"
+run ln -sfn "../../../.agents/skills/demo-video-kit" "$HOME/.gemini/config/skills/demo-video-kit"
+if [[ "$SKIP_SKILLS" -eq 0 ]]; then
+  run bash "$HOME/Documents/Projects/Personal/demo-video-kit/skills/demo-video-kit/get-helpers.sh" || echo "WARN: clipping helpers were not downloaded; run get-helpers.sh again later." >&2
+fi
 
 run cp "$REPO_ROOT/agents/local-env-AGENTS.md" "$HOME/.gemini/config/plugins/local-env/rules/AGENTS.md"
 if [[ "$DRY_RUN" -eq 1 ]]; then
