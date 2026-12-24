@@ -11,7 +11,6 @@ DRY_RUN = "--dry-run" in sys.argv
 PINNED_APPS = [
     "/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app",
     "/Applications/Google Chrome.app",
-    "/Applications/Obsidian.app",
     "/System/Applications/Calendar.app",
     "/Applications/Discord.app",
     "/Applications/Visual Studio Code.app",

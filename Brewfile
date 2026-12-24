@@ -45,9 +45,8 @@ cask "postman"
 cask "tableplus"
 cask "windows-app"
 
-# Knowledge & communication
+# Communication
 cask "discord"
-cask "obsidian"
 
 # macOS menu bar & utility apps
 cask "appcleaner"
