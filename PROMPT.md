@@ -17,7 +17,7 @@ Read ~/Documents/Projects/Personal/mac-bootstrap/BOOTSTRAP.md completely and set
    - macOS Dark mode and exact bottom Dock layout (tilesize 50, show-recents true, 11 pinned apps in order) via `scripts/restore-dock.sh`.
    - VS Code `settings.json` and all extensions in `vscode/extensions.txt`.
    - `mise` runtimes (`node@lts`, `python@3`), `uv` tool (`graphifyy`), `~/.local/bin/figcraft-cli` symlink, and `~/.local/bin/figcraft-mcp` toggle script.
-   - `craftkit` and `demo-video-kit` cloned separately into `~/Documents/Projects/Personal/`, shared `local-env` on-demand routing rules, `figcraft-design` skill (CLI-first), all external skills in `agents/skills-manifest.json` symlinked across `.agents`, `.claude`, `.codex`, and `.gemini/config`, plus Claude/Codex/Copilot instruction files.
+   - `craftkit`, `demo-video-kit`, and `memory-kit` cloned separately into `~/Documents/Projects/Personal/`, shared `local-env` on-demand routing rules, `figcraft-design` skill (CLI-first), all external skills in `agents/skills-manifest.json` symlinked across `.agents`, `.claude`, `.codex`, and `.gemini/config`, plus Claude/Codex/Copilot instruction files.
 4. Enforce these invariants:
    - Keep `~/Documents` strictly PARA: only `Projects`, `Areas`, `Resources`, and `Archives`, with `Projects/{Office,Personal,Freelance,Lab}` seeded from generic templates (no hardcoded repo lists). Place FigCraft's agent folder inside `~/Documents/Resources/ArtCraft/Agents/FigCraft`.
    - Keep `figcraft` MCP OFF globally (CLI-first mode, 0 startup token overhead). Do not add it to global MCP configs unless I explicitly ask.

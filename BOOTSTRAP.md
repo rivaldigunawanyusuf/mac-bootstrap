@@ -55,11 +55,12 @@ Note: This repo is intentionally kept **separate** from `craftkit` so `craftkit`
    - Clones `https://github.com/rivaldigunawanyusuf/craftkit.git` into `~/Documents/Projects/Personal/craftkit` (untouched!)
    - Links `craftkit` plugin (`~/.gemini/config/plugins/craftkit`) and Claude skill (`~/.claude/skills/craftkit`)
    - Clones `https://github.com/rivaldigunawanyusuf/demo-video-kit.git`, links the skill for every agent, and caches its clipping helpers (`ffmpeg-skill`, `remotion-captions`, `remotion-best-practices`), which load only from the kit
+   - Clones `https://github.com/rivaldigunawanyusuf/memory-kit.git`, links it for Claude Code, Antigravity, and Codex, and adds a start hook that loads the current project's memory index (Codex asks to approve it once with `/hooks`)
    - Installs the `graphify` skill for Claude Code, Antigravity, and Codex
    - Installs `local-env` rules (`AGENTS.md` with on-demand Design & UI Skill Routing)
    - Installs bundled `figcraft-design` skill (CLI-first, **0 MCP startup tokens**)
    - Installs all 31 external skills from `agents/skills-manifest.json` (`frontend-design`, `ui-ux-pro-max`, `docx`, `pdf`, `pptx`, `xlsx`, `laravel-best-practices`, `php-best-practices`, `node`, `prisma-*`, and 8 `trailofbits` security skills including `audit-context-building`, `differential-review`, `sharp-edges`, `variant-analysis`, `supply-chain-risk-auditor`, `constant-time-analysis`, `zeroize-audit`, `rust-review`, and 7 `atlassian/forge-skills`) and symlinks across `~/.agents/skills`, `~/.claude/skills`, `~/.codex/skills`, and `~/.gemini/config/skills`
-   - Restores `~/.claude/CLAUDE.md`, `~/.codex/AGENTS.md` (with `RTK.md`, `craftkit/rules/AGENTS.md`, `local-env/rules/AGENTS.md`, and `graphify`), `~/.copilot/copilot-instructions.md`, `~/.copilot/mcp-config.json` (expanding `$HOME` dynamically)
+   - Restores `~/.claude/CLAUDE.md`, `~/.codex/AGENTS.md` (with `RTK.md`, `craftkit/rules/AGENTS.md`, `local-env/rules/AGENTS.md`, the `memory-kit` rule, and `graphify`), `~/.copilot/copilot-instructions.md`, `~/.copilot/mcp-config.json` (expanding `$HOME` dynamically)
    - Restores exact `rtk` plugin, hooks, and rules (`agents/rtk/`) for **Antigravity (`agy`), Claude Code, and Codex** so command output compression is active from turn 1 on all three agents
    - Keeps **`figcraft` MCP OFF globally** by default (saves ~14,300 tokens/session; use `figcraft-mcp init <project>` or `figcraft-mcp on` when live MCP is wanted)
 
