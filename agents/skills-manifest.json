@@ -2,9 +2,11 @@
   "version": "1.0.0",
   "craftkit_repo": "https://github.com/rivaldigunawanyusuf/craftkit.git",
   "demo_video_kit_repo": "https://github.com/rivaldigunawanyusuf/demo-video-kit.git",
+  "memory_kit_repo": "https://github.com/rivaldigunawanyusuf/memory-kit.git",
   "bundled_skills": [
     { "name": "craftkit", "source": "craftkit/skills/craftkit" },
     { "name": "demo-video-kit", "source": "demo-video-kit/skills/demo-video-kit" },
+    { "name": "memory-kit", "source": "memory-kit/skills/memory-kit" },
     { "name": "graphify", "source": "graphify install" },
     { "name": "figcraft-design", "source": "agents/figcraft-design" }
   ],

@@ -213,6 +213,15 @@ if [[ "$SKIP_SKILLS" -eq 0 ]]; then
   run bash "$HOME/Documents/Projects/Personal/demo-video-kit/skills/demo-video-kit/get-helpers.sh" || echo "WARN: clipping helpers were not downloaded; run get-helpers.sh again later." >&2
 fi
 
+# Memory Kit (cloned separately). Antigravity reads it as a plugin, Codex reads skills from ~/.agents/skills.
+MEMORY_KIT="$HOME/Documents/Projects/Personal/memory-kit"
+if [[ ! -d "$MEMORY_KIT" ]]; then
+  run git clone https://github.com/rivaldigunawanyusuf/memory-kit.git "$MEMORY_KIT"
+fi
+run ln -sfn "$MEMORY_KIT" "$HOME/.gemini/config/plugins/memory-kit"
+run ln -sfn "$MEMORY_KIT/skills/memory-kit" "$HOME/.agents/skills/memory-kit"
+run ln -sfn "../../.agents/skills/memory-kit" "$HOME/.claude/skills/memory-kit"
+
 run cp "$REPO_ROOT/agents/local-env-AGENTS.md" "$HOME/.gemini/config/plugins/local-env/rules/AGENTS.md"
 if [[ "$DRY_RUN" -eq 1 ]]; then
   echo "[dry-run] write local-env plugin.json, ~/.claude/CLAUDE.md, ~/.codex/AGENTS.md, ~/.copilot/copilot-instructions.md, ~/.copilot/mcp-config.json"
@@ -225,7 +234,8 @@ else
 }
 EOF
   sed "s|\$HOME|$HOME|g" "$REPO_ROOT/agents/claude-CLAUDE.md" > "$HOME/.claude/CLAUDE.md"
-  sed "s|\$HOME|$HOME|g" "$REPO_ROOT/agents/codex-AGENTS.md" > "$HOME/.codex/AGENTS.md"
+  # Codex does not document support for @file lines, so the memory rule goes in as text.
+  { sed "s|\$HOME|$HOME|g" "$REPO_ROOT/agents/codex-AGENTS.md"; echo; cat "$MEMORY_KIT/rules/AGENTS.md"; } > "$HOME/.codex/AGENTS.md"
   cp "$REPO_ROOT/agents/copilot-instructions.md" "$HOME/.copilot/copilot-instructions.md"
   if [[ ! -f "$HOME/.copilot/mcp-config.json" ]]; then
     cp "$REPO_ROOT/agents/copilot-mcp-config.json" "$HOME/.copilot/mcp-config.json"
@@ -305,6 +315,25 @@ PY
       ln -sfn "../../.gemini/config/skills/graphify" "$HOME/.codex/skills/graphify"
     fi
   fi
+fi
+
+# 10. Memory index at the start of each session (Claude Code, Codex)
+echo "==> Adding the memory-kit start hook"
+if [[ "$DRY_RUN" -eq 1 ]]; then
+  echo "[dry-run] add the memory-kit SessionStart hook to ~/.claude/settings.json and ~/.codex/hooks.json"
+else
+  python3 - "$MEMORY_KIT/skills/memory-kit/scripts/memory.py" "$HOME/.claude/settings.json" "$HOME/.codex/hooks.json" << 'PY'
+import json, pathlib, sys
+script, *files = sys.argv[1:]
+for name in files:
+    path = pathlib.Path(name)
+    data = json.loads(path.read_text()) if path.exists() else {}
+    start = data.setdefault("hooks", {}).setdefault("SessionStart", [])
+    if not any("memory-kit" in json.dumps(item) for item in start):
+        start.append({"hooks": [{"type": "command", "command": f'python3 "{script}" index', "timeout": 10}]})
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
+PY
 fi
 
 echo "==> Keeping FigCraft MCP OFF globally (0 token startup overhead; CLI-first mode)."

@@ -1,6 +1,7 @@
 @RTK.md
 @$HOME/Documents/Projects/Personal/craftkit/rules/AGENTS.md
 @$HOME/.gemini/config/plugins/local-env/rules/AGENTS.md
+@$HOME/Documents/Projects/Personal/memory-kit/rules/AGENTS.md
 
 # External Tools
 - Finding/installing skills -> `find-skills` *(always ask before installing)*
