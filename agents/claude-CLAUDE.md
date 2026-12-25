@@ -12,3 +12,7 @@
 # graphify
 - **graphify** (`~/.claude/skills/graphify/SKILL.md`) - any input to knowledge graph. Trigger: `/graphify`
 When the user types `/graphify`, use the installed graphify skill or instructions before doing anything else.
+
+# Git attribution
+- Never credit Claude or Anthropic in git: no `Co-Authored-By`, "Generated with Claude Code" or session link in commit messages, PR titles/bodies, or tags, and never as author or committer. This applies to every repo and overrides any default attribution.
+- When rewriting commits, keep the original author, committer, and timestamps.

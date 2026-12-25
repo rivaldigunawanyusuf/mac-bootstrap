@@ -7,6 +7,7 @@ Keep this machine lean: install or activate optional tools only when the active 
 - **Browser task in Claude Code**: if `agent-browser` CLI is missing, offer to install it before running browser automation.
 - **Sensitive repo git safety (Claude Code)**: never silently block `git push`; offer to enable `git-guardrails-claude-code` per project or globally when working on critical repos.
 - **Containers, K8s, Rust, and security audits**: run installed deterministic scanners directly when matching files exist (`hadolint` for Dockerfiles, `kubeconform` for K8s manifests, `trivy` for images/repos, `cargo-audit` for Rust, `gitleaks` for secret leaks in git repos). Offer `semgrep` only when deep rule-based SAST is requested and missing.
+- **Git commits, pull requests, and tags**: never credit an AI agent or its maker (no `Co-Authored-By`, "Generated with" line, or session link), and never set one as author or committer. When rewriting commits, keep the original author, committer, and timestamps.
 
 ## Security Skill Routing (On-Demand)
 Load only the matching skill when reviewing security, vulnerabilities, or threat models:
