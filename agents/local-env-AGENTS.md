@@ -9,6 +9,11 @@ Keep this machine lean: install or activate optional tools only when the active 
 - **Containers, K8s, Rust, and security audits**: run installed deterministic scanners directly when matching files exist (`hadolint` for Dockerfiles, `kubeconform` for K8s manifests, `trivy` for images/repos, `cargo-audit` for Rust, `gitleaks` for secret leaks in git repos). Offer `semgrep` only when deep rule-based SAST is requested and missing.
 - **Git commits, pull requests, and tags**: never credit an AI agent or its maker (no `Co-Authored-By`, "Generated with" line, or session link), and never set one as author or committer. When rewriting commits, keep the original author, committer, and timestamps.
 
+## File & Stack Skill Routing (On-Demand)
+Load only the matching skill. If it is missing from your skill list, open `~/.gemini/config/skills/<name>/SKILL.md` (Antigravity drops long descriptions when the list is full).
+- **Excel, CSV, or any spreadsheet** → `xlsx`. **Word documents** → `docx`.
+- **Node.js servers and scripts, including TypeScript** → `node`.
+
 ## Security Skill Routing (On-Demand)
 Load only the matching skill when reviewing security, vulnerabilities, or threat models:
 - **Unfamiliar codebase threat model / trust boundaries** → `audit-context-building`.
