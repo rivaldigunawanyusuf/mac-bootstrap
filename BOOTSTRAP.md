@@ -56,6 +56,7 @@ Note: This repo is intentionally kept **separate** from `craftkit` so `craftkit`
    - Links `craftkit` plugin (`~/.gemini/config/plugins/craftkit`) and the skill for Claude Code and Codex (`~/.claude/skills/craftkit`, `~/.codex/skills/craftkit`)
    - Clones `https://github.com/rivaldigunawanyusuf/demo-video-kit.git`, links the skill for every agent, and caches its clipping helpers (`ffmpeg-skill`, `remotion-captions`, `remotion-best-practices`), which load only from the kit
    - Clones `https://github.com/rivaldigunawanyusuf/memory-kit.git`, links it for Claude Code, Antigravity, and Codex, and adds a start hook that loads the current project's memory index (Codex asks to approve it once with `/hooks`)
+   - Lets the Antigravity CLI read the skill folders without asking (`agents/antigravity-cli-permissions.json`, read only)
    - Installs the `graphify` skill for Claude Code, Antigravity, and Codex
    - Installs `local-env` rules (`AGENTS.md` with on-demand Design & UI Skill Routing and the Git attribution rule) for every agent
    - Installs bundled `figcraft-design` skill (CLI-first, **0 MCP startup tokens**)
