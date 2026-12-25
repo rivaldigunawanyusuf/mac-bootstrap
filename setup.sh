@@ -200,6 +200,7 @@ if [[ ! -d "$HOME/Documents/Projects/Personal/craftkit" ]]; then
 fi
 run ln -sfn "$HOME/Documents/Projects/Personal/craftkit" "$HOME/.gemini/config/plugins/craftkit"
 run ln -sfn "$HOME/Documents/Projects/Personal/craftkit/skills/craftkit" "$HOME/.claude/skills/craftkit"
+run ln -sfn "$HOME/Documents/Projects/Personal/craftkit/skills/craftkit" "$HOME/.codex/skills/craftkit"
 
 # Demo Video Kit (cloned separately). get-helpers.sh caches the clipping skills, which load only from the kit.
 if [[ ! -d "$HOME/Documents/Projects/Personal/demo-video-kit" ]]; then
@@ -234,8 +235,7 @@ else
 }
 EOF
   sed "s|\$HOME|$HOME|g" "$REPO_ROOT/agents/claude-CLAUDE.md" > "$HOME/.claude/CLAUDE.md"
-  # Codex does not document support for @file lines, so the memory rule goes in as text.
-  { sed "s|\$HOME|$HOME|g" "$REPO_ROOT/agents/codex-AGENTS.md"; echo; cat "$MEMORY_KIT/rules/AGENTS.md"; } > "$HOME/.codex/AGENTS.md"
+  bash "$REPO_ROOT/scripts/write-codex-rules.sh"
   cp "$REPO_ROOT/agents/copilot-instructions.md" "$HOME/.copilot/copilot-instructions.md"
   if [[ ! -f "$HOME/.copilot/mcp-config.json" ]]; then
     cp "$REPO_ROOT/agents/copilot-mcp-config.json" "$HOME/.copilot/mcp-config.json"
