@@ -249,6 +249,9 @@ run ln -sfn "../../.agents/skills/figcraft-design" "$HOME/.claude/skills/figcraf
 run ln -sfn "../../.agents/skills/figcraft-design" "$HOME/.codex/skills/figcraft-design"
 run ln -sfn "../../../.agents/skills/figcraft-design" "$HOME/.gemini/config/skills/figcraft-design"
 
+# Antigravity CLI: read access to the skill folders only
+run python3 "$REPO_ROOT/scripts/allow-antigravity-skills.py"
+
 # External skills
 if [[ "$SKIP_SKILLS" -eq 0 ]]; then
   if command -v npx >/dev/null 2>&1 || [[ "$DRY_RUN" -eq 1 ]]; then
