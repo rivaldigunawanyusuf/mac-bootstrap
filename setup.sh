@@ -191,27 +191,27 @@ fi
 run cp "$REPO_ROOT/agents/figcraft-mcp.py" "$HOME/.local/bin/figcraft-mcp"
 run chmod +x "$HOME/.local/bin/figcraft-mcp"
 
-# 8. CraftKit (cloned separately; untouched), local-env rules, agent instructions, and skills
-echo "==> Setting up CraftKit, agent instructions, and skills"
+# 8. Craft Kit (cloned separately; untouched), local-env rules, agent instructions, and skills
+echo "==> Setting up Craft Kit, agent instructions, and skills"
 run mkdir -p "$HOME/Documents/Projects/Personal" "$HOME/.agents/skills" "$HOME/.claude/skills" "$HOME/.codex/skills" "$HOME/.gemini/config/skills" "$HOME/.gemini/config/plugins/local-env/rules" "$HOME/.copilot"
 
-if [[ ! -d "$HOME/Documents/Projects/Personal/craftkit" ]]; then
-  run git clone https://github.com/rivaldigunawanyusuf/craftkit.git "$HOME/Documents/Projects/Personal/craftkit"
+if [[ ! -d "$HOME/Documents/Projects/Personal/craft-kit" ]]; then
+  run git clone https://github.com/rivaldigunawanyusuf/craft-kit.git "$HOME/Documents/Projects/Personal/craft-kit"
 fi
-run ln -sfn "$HOME/Documents/Projects/Personal/craftkit" "$HOME/.gemini/config/plugins/craftkit"
-run ln -sfn "$HOME/Documents/Projects/Personal/craftkit/skills/craftkit" "$HOME/.claude/skills/craftkit"
-run ln -sfn "$HOME/Documents/Projects/Personal/craftkit/skills/craftkit" "$HOME/.codex/skills/craftkit"
+run ln -sfn "$HOME/Documents/Projects/Personal/craft-kit" "$HOME/.gemini/config/plugins/craft-kit"
+run ln -sfn "$HOME/Documents/Projects/Personal/craft-kit/skills/craft-kit" "$HOME/.claude/skills/craft-kit"
+run ln -sfn "$HOME/Documents/Projects/Personal/craft-kit/skills/craft-kit" "$HOME/.codex/skills/craft-kit"
 
-# Demo Video Kit (cloned separately). get-helpers.sh caches the clipping skills, which load only from the kit.
-if [[ ! -d "$HOME/Documents/Projects/Personal/demo-video-kit" ]]; then
-  run git clone https://github.com/rivaldigunawanyusuf/demo-video-kit.git "$HOME/Documents/Projects/Personal/demo-video-kit"
+# Video Kit (cloned separately). get-helpers.sh caches the clipping skills, which load only from the kit.
+if [[ ! -d "$HOME/Documents/Projects/Personal/video-kit" ]]; then
+  run git clone https://github.com/rivaldigunawanyusuf/video-kit.git "$HOME/Documents/Projects/Personal/video-kit"
 fi
-run ln -sfn "$HOME/Documents/Projects/Personal/demo-video-kit/skills/demo-video-kit" "$HOME/.agents/skills/demo-video-kit"
-run ln -sfn "../../.agents/skills/demo-video-kit" "$HOME/.claude/skills/demo-video-kit"
-run ln -sfn "../../.agents/skills/demo-video-kit" "$HOME/.codex/skills/demo-video-kit"
-run ln -sfn "../../../.agents/skills/demo-video-kit" "$HOME/.gemini/config/skills/demo-video-kit"
+run ln -sfn "$HOME/Documents/Projects/Personal/video-kit/skills/video-kit" "$HOME/.agents/skills/video-kit"
+run ln -sfn "../../.agents/skills/video-kit" "$HOME/.claude/skills/video-kit"
+run ln -sfn "../../.agents/skills/video-kit" "$HOME/.codex/skills/video-kit"
+run ln -sfn "../../../.agents/skills/video-kit" "$HOME/.gemini/config/skills/video-kit"
 if [[ "$SKIP_SKILLS" -eq 0 ]]; then
-  run bash "$HOME/Documents/Projects/Personal/demo-video-kit/skills/demo-video-kit/get-helpers.sh" || echo "WARN: clipping helpers were not downloaded; run get-helpers.sh again later." >&2
+  run bash "$HOME/Documents/Projects/Personal/video-kit/skills/video-kit/get-helpers.sh" || echo "WARN: clipping helpers were not downloaded; run get-helpers.sh again later." >&2
 fi
 
 # Memory Kit (cloned separately). Antigravity reads it as a plugin, Codex reads skills from ~/.agents/skills.

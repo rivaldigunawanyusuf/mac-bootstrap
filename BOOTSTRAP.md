@@ -3,9 +3,9 @@
 **How to use on a new Mac (or after crash/reset):**
 Clone this repo and ask your AI agent:
 
-> "Read `BOOTSTRAP.md` in this repo and set up this Mac so everything matches my previous laptop (Homebrew, shell, iTerm2, apps, Dock, VS Code, CraftKit, FigCraft CLI-first, skills, and token-saving setup)."
+> "Read `BOOTSTRAP.md` in this repo and set up this Mac so everything matches my previous laptop (Homebrew, shell, iTerm2, apps, Dock, VS Code, Craft Kit, FigCraft CLI-first, skills, and token-saving setup)."
 
-Note: This repo is intentionally kept **separate** from `craftkit` so `craftkit` stays clean, public, and brand-neutral while this private repo captures your exact Mac setup.
+Note: This repo is intentionally kept **separate** from `craft-kit` so `craft-kit` stays clean, public, and brand-neutral while this private repo captures your exact Mac setup.
 
 ## What Gets Restored Automatically
 
@@ -52,16 +52,16 @@ Note: This repo is intentionally kept **separate** from `craftkit` so `craftkit`
    - `~/Documents/Projects/{Office,Personal,Freelance,Lab}` subfolders seeded with generic rule templates from `templates/projects/` (only when missing — no repo inventory hardcoded)
    - `~/Documents/Resources/ArtCraft/Agents/FigCraft` workspace folder (keeps `~/Documents` strictly PARA: only `Projects`, `Areas`, `Resources`, `Archives`)
 6. **AI Agents, Skills & Token-Saving Setup:**
-   - Clones `https://github.com/rivaldigunawanyusuf/craftkit.git` into `~/Documents/Projects/Personal/craftkit` (untouched!)
-   - Links `craftkit` plugin (`~/.gemini/config/plugins/craftkit`) and the skill for Claude Code and Codex (`~/.claude/skills/craftkit`, `~/.codex/skills/craftkit`)
-   - Clones `https://github.com/rivaldigunawanyusuf/demo-video-kit.git`, links the skill for every agent, and caches its clipping helpers (`ffmpeg-skill`, `remotion-captions`, `remotion-best-practices`), which load only from the kit
+   - Clones `https://github.com/rivaldigunawanyusuf/craft-kit.git` into `~/Documents/Projects/Personal/craft-kit` (untouched!)
+   - Links `craft-kit` plugin (`~/.gemini/config/plugins/craft-kit`) and the skill for Claude Code and Codex (`~/.claude/skills/craft-kit`, `~/.codex/skills/craft-kit`)
+   - Clones `https://github.com/rivaldigunawanyusuf/video-kit.git`, links the skill for every agent, and caches its clipping helpers (`ffmpeg-skill`, `remotion-captions`, `remotion-best-practices`), which load only from the kit
    - Clones `https://github.com/rivaldigunawanyusuf/memory-kit.git`, links it for Claude Code, Antigravity, and Codex, and adds a start hook that loads the current project's memory index (Codex asks to approve it once with `/hooks`)
    - Lets the Antigravity CLI read the skill folders without asking (`agents/antigravity-cli-permissions.json`, read only)
    - Installs the `graphify` skill for Claude Code, Antigravity, and Codex
    - Installs `local-env` rules (`AGENTS.md` with on-demand Design & UI Skill Routing and the Git attribution rule) for every agent
    - Installs bundled `figcraft-design` skill (CLI-first, **0 MCP startup tokens**)
    - Installs all 31 external skills from `agents/skills-manifest.json` (`frontend-design`, `ui-ux-pro-max`, `docx`, `pdf`, `pptx`, `xlsx`, `laravel-best-practices`, `php-best-practices`, `node`, `prisma-*`, and 8 `trailofbits` security skills including `audit-context-building`, `differential-review`, `sharp-edges`, `variant-analysis`, `supply-chain-risk-auditor`, `constant-time-analysis`, `zeroize-audit`, `rust-review`, and 7 `atlassian/forge-skills`) and symlinks across `~/.agents/skills`, `~/.claude/skills`, `~/.codex/skills`, and `~/.gemini/config/skills`
-   - Restores `~/.claude/CLAUDE.md`, `~/.codex/AGENTS.md` (written by `scripts/write-codex-rules.sh` with the RTK, `memory-kit`, `craftkit`, `local-env`, and `graphify` rules as text, because Codex does not load `@file` lines; run it again after changing a rule), `~/.copilot/copilot-instructions.md`, `~/.copilot/mcp-config.json` (expanding `$HOME` dynamically)
+   - Restores `~/.claude/CLAUDE.md`, `~/.codex/AGENTS.md` (written by `scripts/write-codex-rules.sh` with the RTK, `memory-kit`, `craft-kit`, `local-env`, and `graphify` rules as text, because Codex does not load `@file` lines; run it again after changing a rule), `~/.copilot/copilot-instructions.md`, `~/.copilot/mcp-config.json` (expanding `$HOME` dynamically)
    - Restores exact `rtk` plugin, hooks, and rules (`agents/rtk/`) for **Antigravity (`agy`), Claude Code, and Codex** so command output compression is active from turn 1 on all three agents
    - Keeps **`figcraft` MCP OFF globally** by default (saves ~14,300 tokens/session; use `figcraft-mcp init <project>` or `figcraft-mcp on` when live MCP is wanted)
 

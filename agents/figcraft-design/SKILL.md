@@ -24,7 +24,7 @@ Create and edit real, layered `.figcraft` files with **maximum visual craft** an
 2. **Design intentionally (no generic AI slop):**
    - Define variables/tokens first (colors, spacing, radii, type; Light/Dark modes if relevant) and bind paints with `{"$var": "Collection/name"}`.
    - Establish clear visual hierarchy, generous whitespace, cohesive palette, purposeful typography, and WCAG AA contrast (4.5:1 text, 3:1 controls).
-   - Pair with `frontend-design` / `ui-ux-pro-max` / `craftkit` design references when crafting aesthetics.
+   - Pair with `frontend-design` / `ui-ux-pro-max` / `craft-kit` design references when crafting aesthetics.
 3. **Build in one atomic script (`figcraft-cli run`):**
    - Write a JSON array (or JSONL) of `{"command": "<id>", "params": {...}}` commands to a temp/scratch file and run:
      ```sh

@@ -18,14 +18,14 @@ add() {
     return
   fi
   echo
-  sed -e '/^<!--.*-->$/d' -e "s|(\.\./skills/craftkit/|($KITS/craftkit/skills/craftkit/|g" "$1" | sed '/./,$!d'
+  sed -e '/^<!--.*-->$/d' -e "s|(\.\./skills/craft-kit/|($KITS/craft-kit/skills/craft-kit/|g" "$1" | sed '/./,$!d'
 }
 
 {
   sed "s|\$HOME|$HOME|g" "$REPO_ROOT/agents/codex-AGENTS.md"
   add "$REPO_ROOT/agents/rtk/codex-RTK.md"
   add "$KITS/memory-kit/rules/AGENTS.md"
-  add "$KITS/craftkit/rules/AGENTS.md"
+  add "$KITS/craft-kit/rules/AGENTS.md"
   add "$REPO_ROOT/agents/local-env-AGENTS.md"
   # Private notes stay on this Mac and are never part of this repo.
   if [[ -f "$PLUGINS/personal-notes/rules/AGENTS.md" ]]; then

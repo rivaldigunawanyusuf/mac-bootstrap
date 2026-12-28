@@ -28,4 +28,4 @@ Load only the matching skill when the task involves UI/UX or design (including I
 - **FigCraft / `.figcraft` / vibe design / wireframes / canvas prototypes** → `figcraft-design` (CLI-first via `figcraft-cli`; use `figcraft` MCP only when already loaded).
 - **New UI / visual direction / landing page / redesign** → `frontend-design`.
 - **Color palettes, font pairings, design systems, UX/chart/stack guidance** → `ui-ux-pro-max`.
-- **Deep design tokens, WCAG AA, motion, or visual-audit standards** → `craftkit` (only when needed).
+- **Deep design tokens, WCAG AA, motion, or visual-audit standards** → `craft-kit` (only when needed).

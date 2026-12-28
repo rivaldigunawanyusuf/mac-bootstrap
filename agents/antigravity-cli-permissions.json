@@ -3,9 +3,9 @@
     "read_file($HOME/.agents/skills)",
     "read_file($HOME/.gemini/config/skills)",
     "read_file($HOME/.gemini/skills)",
-    "read_file($HOME/.cache/demo-video-kit/skills)",
-    "read_file($HOME/Documents/Projects/Personal/craftkit/skills)",
-    "read_file($HOME/Documents/Projects/Personal/demo-video-kit/skills)",
+    "read_file($HOME/.cache/video-kit/skills)",
+    "read_file($HOME/Documents/Projects/Personal/craft-kit/skills)",
+    "read_file($HOME/Documents/Projects/Personal/video-kit/skills)",
     "read_file($HOME/Documents/Projects/Personal/memory-kit/skills)"
   ]
 }

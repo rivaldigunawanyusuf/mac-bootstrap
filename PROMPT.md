@@ -17,12 +17,12 @@ Read ~/Documents/Projects/Personal/mac-bootstrap/BOOTSTRAP.md completely and set
    - macOS Dark mode and exact bottom Dock layout (tilesize 50, show-recents true, 11 pinned apps in order) via `scripts/restore-dock.sh`.
    - VS Code `settings.json` and all extensions in `vscode/extensions.txt`.
    - `mise` runtimes (`node@lts`, `python@3`), `uv` tool (`graphifyy`), `~/.local/bin/figcraft-cli` symlink, and `~/.local/bin/figcraft-mcp` toggle script.
-   - `craftkit`, `demo-video-kit`, and `memory-kit` cloned separately into `~/Documents/Projects/Personal/`, shared `local-env` on-demand routing rules, `figcraft-design` skill (CLI-first), all external skills in `agents/skills-manifest.json` symlinked across `.agents`, `.claude`, `.codex`, and `.gemini/config`, plus Claude/Codex/Copilot instruction files.
+   - `craft-kit`, `video-kit`, and `memory-kit` cloned separately into `~/Documents/Projects/Personal/`, shared `local-env` on-demand routing rules, `figcraft-design` skill (CLI-first), all external skills in `agents/skills-manifest.json` symlinked across `.agents`, `.claude`, `.codex`, and `.gemini/config`, plus Claude/Codex/Copilot instruction files.
 4. Enforce these invariants:
    - Keep `~/Documents` strictly PARA: only `Projects`, `Areas`, `Resources`, and `Archives`, with `Projects/{Office,Personal,Freelance,Lab}` seeded from generic templates (no hardcoded repo lists). Place FigCraft's agent folder inside `~/Documents/Resources/ArtCraft/Agents/FigCraft`.
    - Keep `figcraft` MCP OFF globally (CLI-first mode, 0 startup token overhead). Do not add it to global MCP configs unless I explicitly ask.
    - Verify `rtk` hooks are initialized for token compression if `rtk` is installed.
-   - Never commit secrets, tokens, SSH keys, or modify `craftkit`.
+   - Never commit secrets, tokens, SSH keys, or modify `craft-kit`.
 5. Run verification and show me the exact results:
    - `brew bundle check --file ~/Documents/Projects/Personal/mac-bootstrap/Brewfile`
    - `figcraft-cli --version`
@@ -45,5 +45,5 @@ Update my ~/Documents/Projects/Personal/mac-bootstrap snapshot from this Mac:
 - Refresh scripts/restore-dock.sh with the current Dock layout and pinned app order.
 - Refresh agents/ configs and skills-manifest.json.
 - Run syntax checks, `plutil -lint`, JSON validation, and grep for `/Users/` and secrets before committing and pushing to origin/main.
-- Keep `craftkit` completely untouched and `~/Documents` strictly PARA.
+- Keep `craft-kit` completely untouched and `~/Documents` strictly PARA.
 ```
